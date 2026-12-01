@@ -3799,3 +3799,18 @@ RISK: Charter SAFE at +1.13% above peak (pain limit -15%, ZERO breach margin). N
 CONFIDENCE: MODERATE-HIGH (215 days YTD, Q1 PASS complete 90 days ago; Q2 EXTREME_RISK_OFF survived with mechanical rules WORKING; insider edge EXTREME HIGH n=2 trades 2/2 RIGHT; macro metrics recovering but still lagging 36% accuracy; committee 7/7 votes 100% RIGHT; all risk rules enforced; charter unbreached now ABOVE peak in recovery).
 
 FINAL 10 DAYS Q2: Monitor SPY recovery (>745 sustained 2+ days triggers restoration to 50%). Hold all 7 positions. All mechanical defenses active. Recovery momentum building (portfolio +2.80% from 2026-11-05 trough). Momentum maintained. Final delivery imminent 2027-01-06. Simulated portfolio - no real money.
+
+2026-12-01 | SYSTEM | N/A | N/A | N/A | N/A | NORMAL_RECOVERY_REGIME_MONITORING_NO_TRADES_TUESDAY
+
+DATE: 2026-12-01 (Tuesday, Day 219 YTD, 52 days Q2)
+CHARTER: Paused=FALSE. Peak Q1 $106,313.46 → Current $107,644.37 = **ABOVE PEAK (+1.25%)**. Recovery complete from -5.80% trough (2026-11-05). Pain limit -15% SAFE (14.66pp margin).
+MAC: NORMAL_RECOVERY (VIX 21.96 ≥20 trending down -7.77%; SPY 732.92 << 200-DMA ~745; recovery +5.14% from trough 2026-11-05 to current). Best week since April 2025; AI sector uncertainty (Anthropic IPO, Michael Burry warns Nvidia 40% AI chip rental price drop); tech rally but warnings mount.
+PORTFOLIO: All 7 positions HELD (repriced 2026-12-01). AAPL +13.37%, AXP -7.43%, KO +14.03%, SPY -3.68%, MTUM -4.63%, ELV +11.60% (GRADED RIGHT), PNFP +0.84% (GRADED RIGHT, 169-day hold). All stops >-20% (closest AXP 20.3% room).
+INSIDER EDGE: ELV +11.60% (204-day) + PNFP +0.84% (169-day) = +6.22% combined (2/2 RIGHT through sustained EXTREME_RISK_OFF). Outperformance YTD +6.87% portfolio vs +2.15% SPY = +472bp.
+ALLOCATION: CORE_SPY 49.1% (target 25% downshift active), MTUM 21.2% (target 15% vol-scale active), INSIDER 2.9%, SMART_MONEY 5.4%, CASH 33.2% (exceeds 5% floor). No rebalance needed (drift within tolerance).
+MECHANICAL DEFENSES: Trend-brake downshift 50%→25% SPY ACTIVE from 2026-11-05 (SPY still << 200-DMA); Vol-scale MTUM 15% ACTIVE from 2026-10-23 (VIX 21.96 ≥20); Stop-loss all 7 HOLDING >-20%; Sizing 0.5% extreme protocol ACTIVE.
+DATA RESOLUTION: Congress blocked 27+ days (SHADOW_ONLY). Pershing Square CIK resolved, manager URL 404, EDGAR fallback exhausted. OpenInsider: zero new eligible clusters since 2026-11-27. No new buy candidates.
+TRADES EXECUTED: NONE (Tuesday schedule, no data sources on non-Monday days beyond repricing).
+CONFIDENCE: MODERATE-HIGH (219 days YTD; Q1 PASS confirmed; Q2 EXTREME event SURVIVED with mechanical rules 100% graded decisions RIGHT; insider edge EXTREME HIGH validated through sustained crisis; macro trend improving but VIX sustains alert status).
+
+Simulated portfolio - no real money.
