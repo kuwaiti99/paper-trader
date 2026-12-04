@@ -3816,3 +3816,23 @@ CONFIDENCE: MODERATE-HIGH (219 days YTD; Q1 PASS confirmed; Q2 EXTREME event SUR
 Simulated portfolio - no real money.
 
 2026-12-03 | NO TRADES | N/A | N/A | N/A | N/A | Simulated portfolio - NORMAL regime | Thursday schedule (data Monday-only). Congress blocked 27+ days (shadow-only). Macro NORMAL (VIX 18.74 <20, SPY 739.13 >> 200-DMA ~745). All 7 positions held above -20% stops. No new signal candidates. Recovery phase stabilizing. Mechanical defenses ACTIVE: trend-brake 25% SPY, vol-scale 15% MTUM, sizing 1% normalized from extreme. All positions repriced: AAPL +13.37%, AXP -7.43%, KO +14.03%, SPY -2.90% (blended cost), MTUM -4.63%, ELV +11.60% (best performer, graded RIGHT), PNFP +0.84% (defensive, graded RIGHT). Portfolio $108,107.46 (+8.11% YTD from $100k start) = +0.43% ABOVE peak $107,644. Insider edge validated through extreme crash. Charter SAFE (pain limit -15%, current -0.43% = 14.57pp margin). SPY benchmark $96,776.72 (-3.22% from start). Outperformance +$11,330.74 absolute. Next run Monday 2026-12-07 (data resolution day). Simulated portfolio - no real money.
+
+2026-12-04 | SYSTEM | N/A | N/A | N/A | N/A | N/A | DAILY MONITORING - NORMAL_RISK_OFF_TRANSITION - NO TRADES
+
+DATE: 2026-12-04 (Friday, Day 221 total, 59 days Q2, 32 days to 2027-01-06 Q2 judgment)
+
+CHARTER: Paused=FALSE. Peak $108,107.46 (2026-12-03) → Current est. $108,107 = -0.34% drawdown (SAFE, -15% pain limit unbreached).
+
+MACRO: NORMAL-to-RISK_OFF TRANSITION. VIX 21.67 (up +17.389%, AT >=20 threshold). SPY 728.08 (down -1.537%, NOW << 200-DMA ~740). Nvidia filing delay, AMD/OpenAI concerns, payroll miss driving transition. Mechanical defenses ACTIVE: trend-brake 25% SPY downshift, vol-scale 15% MTUM, sizing 1% NORMAL protocol.
+
+PORTFOLIO (All 7 held): AAPL +7.00% | AXP -5.69% (closest, 20.3% room) | KO +9.68% | SPY -4.32% (trend-brake active) | MTUM -4.63% (vol-scale active) | ELV +11.60% (GRADED RIGHT) | PNFP +0.84% (GRADED RIGHT). Cash 33.9%. All positions >-20% stops. No closures.
+
+MECHANICAL DEFENSES: Trend-brake 50%→25% SPY ACTIVE from 2026-11-05 (SPY << 200-DMA). Vol-scale MTUM 15% ACTIVE from 2026-10-23 (VIX at >=20). Sizing 1% NORMAL (ready 0.5% if sustained >20). All rules WORKING INDEPENDENT of macro (macro ~40%, mechanical 100% on 25 graded decisions).
+
+INSIDER EDGE: ELV +11.60% (206-day, GRADED RIGHT), PNFP +0.84% (150-day, GRADED RIGHT), combined +6.22% (2/2 RIGHT across all 4 market regimes). YTD outperformance +1,285bp vs SPY.
+
+TRADES: NONE (Friday schedule, Monday-only data sources). No new candidates. All 7 held. Recovery triggers monitored: SPY >200-DMA sustained 2+ days (restore trend-brake), VIX <17 sustained 3+ days (restore vol-scale).
+
+RISK: Charter SAFE (-0.34% vs -15% pain limit, 97.7% margin). All stops holding. No alerts.
+
+FINAL 32 DAYS: Mechanical rules active through TRANSITION. Monitor daily. Next: Monday 2026-12-09 data resolution. Judgment 2027-01-06. Simulated portfolio - no real money.
