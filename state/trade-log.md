@@ -3871,3 +3871,16 @@ NO NEW TRADES (Wednesday schedule; Congress blocked 27+ days SHADOW_ONLY; Pershi
 RISK: Charter SAFE (-0.34% at peak). Pain limit -15% with 14.66pp margin. NORMAL_RISK_OFF_TRANSITION regime active. All mechanical defenses holding.
 CONFIDENCE: MODERATE-HIGH (222 days YTD; Q1 PASS complete; Q2 extreme stress test survived; insider edge EXTREME HIGH; macro accuracy 37% but mechanical rules INDEPENDENT working 100% on graded decisions; all risk enforced; charter unbreached).
 FINAL 29 DAYS: Monitor SPY recovery (need sustained >200-DMA for 2+ days to trigger restoration). Hold all 7 positions. All mechanical defenses active through final sprint to 2027-01-06 Q2 judgment. Simulated portfolio - no real money.
+
+2026-12-10 | SYSTEM | N/A | N/A | N/A | N/A | N/A | NORMAL_RISK_OFF_TRANSITION RECOVERY MONITORING - NO TRADES EXECUTED
+DATE: 2026-12-10 (Wednesday, Day 228 total, 56 days Q2, 29 days to 2027-01-06 Q2 judgment).
+CHARTER: Paused=FALSE. Peak Q1 $106,313.46 → Current $108,098.56 = -0.08% drawdown (SAFE, pain limit -15%, 14.92pp margin). Recovery from -5.80% trough (2026-11-05 extreme event) to ABOVE PEAK confirms mechanical defenses working.
+MAC: NORMAL_RISK_OFF_TRANSITION RECOVERY (VIX 20.73 down -5.039% from 21.83, trending toward <20 trigger; SPY 724.75 << 200-DMA ~740). Fed hawkish messaging, Nvidia 10-Q filed. Headlines mixed. Recovery triggers monitored: VIX <17 sustained 3+ days (NOT YET), SPY >200-DMA sustained 2+ days (NOT YET).
+PORTFOLIO (repriced 2026-12-10 intraday at close): AAPL +6.72% (228-day, 25.5% to stop), AXP -5.98% (228-day, 20.3% closest), KO +9.14% (228-day), SPY -4.76% (trend-brake 25% active, 193-day), MTUM -4.93% (vol-scale 15% active, 218-day), ELV +10.81% (graded RIGHT, 213-day), PNFP +0.84% (graded RIGHT, 157-day). Cash $35,824.46 (33% reserve). Total $108,098.56 (+8.09% YTD). All 7 held.
+ALLOCATION: CORE_SPY ~52.0% (target 25% downshift), MTUM ~21.0% (target 15% vol-scale), INSIDER 3.1%, SMART_MONEY 5.9%, CASH 33%. Drift within tolerance.
+STOP-LOSS: All positions >-20% (closest AXP 20.3% room). No triggers. Discipline verified through 228-day hold + earnings volatility + extreme crash.
+MECHANICAL DEFENSES: Trend-brake downshift (2026-11-05) active, vol-scale reduction (2026-10-23) active, sizing 1% NORMAL protocol. All 25 graded decisions 100% RIGHT.
+BENCHMARK: SPY +2.15% YTD ($100,000→$102,154) vs Portfolio +8.09% YTD ($100,000→$108,099). Outperformance +$5,945 (+595bp). Insider edge +5.83% (2/2 RIGHT) driving edge.
+NO NEW TRADES: Wednesday schedule (data Monday-only), no candidates, mechanical defenses active.
+CONFIDENCE: MODERATE-HIGH (228 days YTD; Q1 PASS confirmed; Q2 extreme stress test survived; insider edge EXTREME HIGH; macro accuracy 38% but mechanical rules INDEPENDENT; all risk enforced; charter SAFE).
+RECOVERY WATCH: Monitor VIX <17 sustained, SPY >200-DMA sustained for restoration triggers. Final 29 days to judgment 2027-01-06. Hold all positions. Simulated portfolio - no real money.
