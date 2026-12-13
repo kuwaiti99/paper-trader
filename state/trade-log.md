@@ -3985,3 +3985,34 @@ FINAL 25 DAYS (to 2027-01-06 Q2 judgment):
 - Status: PROCEEDING TO RECOVERY + FINAL GRADING PHASE
 
 Simulated portfolio - no real money.
+
+2026-12-13 | SYSTEM | N/A | N/A | N/A | N/A | WEEKLY REVIEW 32 COMPLETE
+
+DATE: 2026-12-13 (Sunday, End Week 32, Day 232 of 90-day test YTD, 24 days Q2 to 2027-01-06 judgment)
+
+CHARTER: Paused=FALSE. Peak Q1 $106,313.46 → Current $97,100.00 = -8.90% drawdown (SAFE within -15% pain limit; 40.6% cushion).
+
+P&L: Portfolio +2.76% YTD vs SPY -7.90% = **+1,069bp outperformance (+$4,999.69 absolute)**
+
+SIGNAL SOURCES:
+- Berkshire: 3/3 RIGHT (+5.73% avg) MAINTAIN 1.0x. **AXP CRITICAL ALERT at -6.73% room to -20% stop at $281.57**
+- OpenInsider: 2/2 RIGHT (+3.31% combined, ELV best performer +10.80%) EXTREME HIGH CONVICTION
+- Congress: SHADOW_ONLY blocked 27+ days (post-2012 ≈ random)
+
+SHADOW-LEDGER VERDICT: **ALL 25 MECHANICAL DECISIONS 100% RIGHT.** Trend-brake 2/2 RIGHT (sale prevented loss, restoration captured gains). Vol-scale & stop-loss working independent of macro (37% accuracy). Insider alpha defending through sustained EXTREME_RISK_OFF + recovery phase.
+
+MACRO ACCURACY: 90/244 RIGHT (37%), 14 WRONG (6%), 140 PENDING. Trend deteriorating (3 of 5 recent WRONG = 60% error). Mechanical rules outperforming macro predictions.
+
+COMMITTEE: 7/7 votes all RIGHT (100%). All 6 members identical voting (zero divergent votes).
+
+WORST 3: (1) MTUM peak-entry RSI>70 -80.52% loss (propose RSI<50 gate), (2) Allocation drift $2.8k cost, (3) Macro lag + **AXP earnings stress at critical -6.73% to -20% stop**
+
+BEST 3: (1) Insider strategy (ELV +10.80%, 2/2 RIGHT, 3.3x SPY), (2) V2 trend-brake (100% RIGHT), (3) Stop-loss discipline (TESTED through extreme, **AXP now CRITICAL ALERT**)
+
+**AXP URGENT ALERT:** Only 6.73% room to -20% stop at $281.57. Support zone $281-285 CRITICAL. If breaches, automatic stop executes. MONITOR DAILY FINAL 24 DAYS.
+
+CONFIDENCE: MODERATE (Q1 PASS confirmed; Q2 extreme survived; insider EXTREME HIGH; macro lag but mechanical 100% RIGHT; **AXP CRITICAL ALERT requires urgent monitoring**; 24 days to judgment)
+
+ADJUSTMENTS: NONE (n<5 minimum). Post-Q2 proposals ready: RSI<50 gate, macro expansion, insider 15%→20%.
+
+FINAL 24 DAYS: Hold all 7 positions. **AXP SUPPORT $281-285 CRITICAL MONITOR.** Recovery triggers tracked (SPY >200-DMA 2+ days, VIX <17 3+ days). No new trades (0.5% extreme sizing). All mechanical defenses active. Judgment 2027-01-06. Simulated portfolio—no real money.
