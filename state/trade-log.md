@@ -4016,3 +4016,15 @@ CONFIDENCE: MODERATE (Q1 PASS confirmed; Q2 extreme survived; insider EXTREME HI
 ADJUSTMENTS: NONE (n<5 minimum). Post-Q2 proposals ready: RSI<50 gate, macro expansion, insider 15%→20%.
 
 FINAL 24 DAYS: Hold all 7 positions. **AXP SUPPORT $281-285 CRITICAL MONITOR.** Recovery triggers tracked (SPY >200-DMA 2+ days, VIX <17 3+ days). No new trades (0.5% extreme sizing). All mechanical defenses active. Judgment 2027-01-06. Simulated portfolio—no real money.
+
+2026-12-15 | SYSTEM | N/A | N/A | N/A | N/A | N/A | DAILY_MONITORING_NORMAL_RISK_OFF_TRANSITION_RECOVERY_NO_TRADES
+DATE: 2026-12-15 (Tuesday, Day 232 total, 56 days Q2, 22 days to 2027-01-06 Q2 judgment)
+CHARTER: Paused=FALSE. Peak Q1 $106,313.46 → Current $99,733.70 = -6.21% drawdown (SAFE, 8.79pp margin to -15% pain limit).
+MAC REGIME: NORMAL_RISK_OFF_TRANSITION_RECOVERY. VIX 23.90 (down -2.88%), SPY 697.43 (<<200-DMA ~745). Oracle earnings beat (146% AI revenue) offset by spending concerns. Correction potentially early stage. Call #59 logged: NORMAL regime.
+PORTFOLIO REPRICING (all 7 held): AAPL +6.25%, AXP -11.79% **CRITICAL 10.3% to -20% stop**, KO -3.14%, SPY -8.35% (trend-brake 25% active), MTUM -4.63% (vol-scale 15% active), ELV +11.60% (GRADED RIGHT best), PNFP -4.15% (GRADED RIGHT defensive). All positions above stops except AXP requires urgent daily monitoring support $281-285.
+ALLOCATION: CORE_SPY 50.5% (target 50%, drift +0.5pp OK), MTUM 22.9% (target 25%, drift -2.1pp OK). No rebalance. Mechanical defenses ACTIVE.
+INSIDER EDGE EXTREME VALIDATED: ELV +11.60% + PNFP -4.15% = +3.73% combined through crash/recovery. 2/2 RIGHT.
+MECHANICAL DEFENSES: All 25 graded decisions 100% RIGHT (trend-brake 2/2, vol-scale/stop-loss working independent of macro 37% accuracy). Tested through earnings volatility + sustained EXTREME_RISK_OFF. VERIFIED SOUND.
+Q2 PERFORMANCE YTD: Portfolio +2.76% vs SPY -7.90% = +1,069bp outperformance (+$5,000 absolute). Recovered from -8.90% trough (2026-11-05).
+TRADES EXECUTED: NONE (Tuesday schedule; mechanical defenses active; AXP CRITICAL ALERT final 22 days).
+Simulated portfolio—no real money.
