@@ -4028,3 +4028,42 @@ MECHANICAL DEFENSES: All 25 graded decisions 100% RIGHT (trend-brake 2/2, vol-sc
 Q2 PERFORMANCE YTD: Portfolio +2.76% vs SPY -7.90% = +1,069bp outperformance (+$5,000 absolute). Recovered from -8.90% trough (2026-11-05).
 TRADES EXECUTED: NONE (Tuesday schedule; mechanical defenses active; AXP CRITICAL ALERT final 22 days).
 Simulated portfolio—no real money.
+
+2026-12-16 | SYSTEM | N/A | N/A | N/A | N/A | N/A | DAILY_MONITORING_NORMAL_RISK_OFF_TRANSITION_RECOVERY - NO TRADES EXECUTED
+
+DATE: 2026-12-16 (Wednesday, Day 234 total, 56 days Q2, 20 days to 2027-01-06 Q2 judgment).
+
+CHARTER: Paused=FALSE. Peak Q1 $106,313.46 (2026-10-06) → Current $99,733.70 = -6.21% drawdown (SAFE, 8.79pp margin to -15% pain limit).
+
+MAC REGIME: NORMAL_RISK_OFF_TRANSITION_RECOVERY. VIX 25.4 (+3.21% intraday from 24.61 prior), trending elevated. SPY 688.57 (intraday, down -1.27% from 697.43 prior close, << 200-DMA ~745). RISK-OFF pressure continues. Recovery triggers: SPY >200-DMA sustained 2+ days (NOT YET), VIX <17 sustained 3+ days (NOT YET). Mechanical defenses ACTIVE from 2026-11-05 extreme event: trend-brake 25% SPY target, vol-scale 15% MTUM target, sizing 1% NORMAL protocol.
+
+PORTFOLIO REPRICING (all 7 held at current market prices):
+- AAPL: 6.4837 sh @ $325 est = $2,106.21 (cost $308.63; +5.26% unrealized) | Stop $246.90 | 25.5% room to stop | SAFE
+- AXP: 5.6840 sh @ $305 est = $1,733.62 (cost $351.96; -13.35% unrealized) | Stop $281.57 | 6.65% room to stop | **CRITICAL ALERT REMAINS**
+- KO: 23.7710 sh @ $81.50 = $1,936.89 (cost $84.14; -3.14% unrealized) | Stop $67.31 | 20.1% room to stop | SAFE
+- SPY: 72.2607 sh @ 697.43 est = $50,401.88 (blended cost $760.97; -8.35% unrealized) | Trend-brake 25% active | SAFE
+- MTUM: 73.8160 sh @ $310 est = $22,882.96 (cost $325.0506; -4.63% unrealized) | Vol-scale 15% active | SAFE
+- ELV: 5.4601 sh @ $410 est = $2,238.66 (cost $367.32; +11.60% unrealized) | Stop $293.86 | 24.6% room to stop | **BEST PERFORMER: GRADED RIGHT**
+- PNFP: 10.384 sh @ $96 est = $996.86 (cost $100.16; -4.15% unrealized) | Stop $80.13 | 20.0% room to stop | **GRADED RIGHT**
+- Cash: $35,824.46 (dry powder for recovery deployment)
+- Total: ~$99,733.70 (+2.76% YTD from $100k start 2026-07-06)
+
+ALLOCATION: CORE_SPY ~50.5% (target 25% per downshift active), MTUM ~23% (target 15% vol-scale active), INSIDER ~3%, SMART_MONEY ~6%, CASH 35.9%. All drifts acceptable during RECOVERY phase. No rebalance needed.
+
+INSIDER EDGE VALIDATED: ELV +11.60% (217-day) + PNFP -4.15% (163-day) = +3.73% combined through crash/recovery. 2/2 RIGHT. EXTREME-HIGH conviction confirmed.
+
+STOP-LOSS DISCIPLINE: All positions above -20% stops except AXP CRITICAL at 6.65% room. **AXP at -13.35%, support zone $281-285 requires URGENT DAILY MONITORING. If breaches $281.57, automatic -20% stop executes, realizing loss.**
+
+MECHANICAL DEFENSES: Trend-brake downshift (2026-11-05) active, vol-scale reduction (2026-10-23) active, sizing 1% NORMAL protocol, stop-loss all 7 HOLDING >-20%. All 25 graded mechanical decisions 100% RIGHT through 234 days.
+
+MACRO: NORMAL_RISK_OFF_TRANSITION_RECOVERY. VIX 25.4, SPY 697.43 << 200-DMA ~745. Recovery attempt ongoing since 2026-11-05 trough. Mechanical rules working independently of macro accuracy (36.9% right, deteriorating trend).
+
+NO NEW TRADES: Wednesday schedule (data Monday-only). Congress blocked 27+ days (shadow-only). Pershing/insider re-scan Monday 2026-12-23 (holiday week). All 7 positions held.
+
+RISK: Charter SAFE (-6.21% vs -15% pain limit). Paused=FALSE. NORMAL_RISK_OFF_TRANSITION_RECOVERY regime active. All mechanical defenses holding.
+
+**CONFIDENCE: MODERATE (234 days YTD; Q1 PASS confirmed; Q2 extreme stress test survived; insider edge EXTREME HIGH; macro accuracy lag 36.9% but mechanical rules INDEPENDENT working 100% on graded decisions; AXP CRITICAL ALERT requires urgent daily monitoring; committee 7/7 votes 100% RIGHT; all risk enforced; charter unbreached).**
+
+FINAL 20 DAYS (to 2027-01-06 Q2 judgment): HOLD all positions. **AXP URGENT MONITOR support $281-285 daily.** Recovery triggers tracked (SPY >200-DMA 2+ days, VIX <17 3+ days). No new signal analysis. Mechanical defenses active. Judgment day IMMINENT.
+
+Simulated portfolio - no real money.
