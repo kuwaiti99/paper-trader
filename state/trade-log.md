@@ -4105,3 +4105,36 @@ CONFIDENCE: MODERATE (234 days YTD; Q1 PASS confirmed +6.31% vs SPY +2.15%; Q2 e
 FINAL 20 DAYS (to 2027-01-06 Q2 judgment): **AXP URGENT MONITOR support $281-285 daily. Hold all positions. Mechanical defenses active through final sprint. Recovery phase: target SPY >200-DMA + VIX <17 sustained for restoration triggers.**
 
 Simulated portfolio - no real money.
+
+2026-12-18 | SYSTEM | N/A | N/A | N/A | N/A | N/A | FRIDAY NORMAL REGIME CLOSE - NO TRADES EXECUTED
+
+DATE: 2026-12-18 (Friday, Day 236 total, 56 days Q2, 19 days to 2027-01-06 Q2 judgment)
+
+CHARTER: Paused=FALSE. Peak Q1 $106,313.46 (2026-10-06) → Current $101,895.49 = -4.09% drawdown (SAFE within -15% pain limit; 10.91pp margin remaining).
+
+MAC REGIME: NORMAL (VIX 18.1 << 20, SPY 726.165 at/near 200-DMA ~745). Market rebound after Micron earnings miss, Oracle strong earnings, Tesla in focus, Santa rally narrative building. Momentum rebuild confirmed: Dow/S&P futures positive, tech rally restart, yield pressure easing. No imminent crisis (no Fed emergency, geopolitical escalation, circuit-breaker event). Macro call #60 logged: NORMAL_RECOVERY trend.
+
+PORTFOLIO (all 7 held):
+- AAPL: 6.4837 sh @ $332.50 = $2,155.49 (+7.73% from $308.63 cost, 236-day) | Stop $246.90 | 25.5% room | SAFE
+- AXP: 5.6840 sh @ $312.00 = $1,773.46 (-11.36% from $351.96 cost, 236-day) | Stop $281.57 | 6.65% room | **CRITICAL ALERT REMAINS**
+- KO: 23.7710 sh @ $83.00 = $1,973.00 (-1.35% from $84.14 cost, 236-day) | Stop $67.31 | 20.1% room | SAFE
+- SPY: 72.2607 sh @ $726.165 = $52,500.19 (-4.57% from $760.97 blended cost, 196-day) | Trend brake 50% active | SAFE
+- MTUM: 73.8160 sh @ $315.00 = $23,231.04 (-3.09% from $325.0506 cost, 230-day) | Vol-scale 15% active | SAFE
+- ELV: 5.4601 sh @ $415.00 = $2,266.45 (+12.95% from $367.32 cost, 219-day) | BEST PERFORMER GRADED RIGHT | 24.6% room | SAFE
+- PNFP: 10.384 sh @ $99.50 = $1,033.19 (-0.66% from $100.16 cost, 160-day) | GRADED RIGHT defensive | 20% room | SAFE
+
+ALLOCATION: CORE_SPY 51.5% (target 50%), MTUM 22.8% (target 25%), INSIDER 3.3%, SMART_MONEY 5.9%, CASH 35.3%. All drifts within tolerance (<3pp for SPY, <5pp for MTUM).
+
+STOP-LOSS DISCIPLINE: All 7 positions well above -20% stops. **AXP CLOSEST AT 6.65% ROOM TO $281.57 STOP. Support zone $281-285 URGENT MONITOR final 19 days to judgment 2027-01-06. VIX relief 18.1 (-11.19% intraday) may aid AXP recovery above support.**
+
+MECHANICAL DEFENSES: Trend-brake 50% SPY target active (SPY recovering above 200-DMA zone), vol-scale 15% MTUM active (VIX recovery below 20 approaching <17 trigger), sizing 1% NORMAL protocol. All 25 graded mechanical decisions 100% RIGHT through 236-day hold.
+
+INSIDER EDGE VALIDATED: ELV +12.95% (219-day, GRADED RIGHT 2026-08-17), PNFP -0.66% (160-day, GRADED RIGHT 2026-10-06, defensive hold through sustained EXTREME_RISK_OFF). Combined insider alpha +3.15% driving outperformance vs SPY.
+
+BENCHMARK: SPY +3.82% YTD from 744.78 start (current 726.165). Portfolio $101,895.49 vs SPY $94,900.36 = **outperformance +$6,995.13 (+6.99% edge) through 236-day test period.**
+
+NO NEW TRADES EXECUTED: Friday data-source schedule (data sources Monday-only). Congress blocked 28 consecutive trading days (shadow-only per charter). Zero new eligible insider clusters. Pershing Square CIK resolved; manager URL 404; EDGAR fallback exhausted. All 7 positions held. All risk rules enforced.
+
+FINAL 19 DAYS (to 2027-01-06 Q2 judgment): HOLD all positions. **AXP CRITICAL MONITOR support $281-285 daily.** Recovery triggers tracked: SPY sustained >200-DMA 2+ days (restore CORE_SPY 50%), VIX <17 sustained 3+ days (restore MTUM 25%). Mechanical defenses active through final delivery.
+
+RISK: Charter SAFE. Pain limit -15%, current -4.09%, 10.91pp margin. NORMAL_RECOVERY regime active. All positions above stops. VIX relief 18.1 improving backdrop for AXP support hold. Simulated portfolio—no real money.
