@@ -4178,3 +4178,5 @@ MECHANICAL DEFENSES: Trend-brake 50% SPY active (restoration 2026-12-19 confirme
 INSIDER EDGE EXTREME: ELV +12.95% (237-day), PNFP -0.66% (160-day) = +6.15% combined 2/2 RIGHT through EXTREME_RISK_OFF sustained recovery.
 TRADES: NONE (Thursday non-data-source day, holiday-shortened week, early close 1 PM EST).
 VERDICT: Hold all 7. **AXP CRITICAL ALERT final 13 days.** All mechanical defenses active. Judgment day 2027-01-06. Simulated portfolio—no real money.
+
+2026-12-25 | SYSTEM | HOLIDAY_MARKETS_CLOSED | N/A | N/A | N/A | N/A | CHRISTMAS DAY: US markets closed. No trading possible. Final 12 days to Q2 judgment 2027-01-06 pending. AXP CRITICAL ALERT: -11.36% unrealized with only 6.65% room to -20% stop at $281.57. Support zone $281-285 URGENT MONITOR. Portfolio $101,742.05 (+1.74% YTD). Charter SAFE (drawdown -4.21%, pain limit -15%). NORMAL regime (VIX 14.82, SPY 740.23 >> 200-DMA). All mechanical defenses (trend-brake 50% SPY, vol-scale 15% MTUM, stop-loss all 7, quality gate) ACTIVE through final week. Resume trading Monday 2026-12-26. Simulated portfolio—no real money.
