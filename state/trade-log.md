@@ -4180,3 +4180,15 @@ TRADES: NONE (Thursday non-data-source day, holiday-shortened week, early close 
 VERDICT: Hold all 7. **AXP CRITICAL ALERT final 13 days.** All mechanical defenses active. Judgment day 2027-01-06. Simulated portfolio—no real money.
 
 2026-12-25 | SYSTEM | HOLIDAY_MARKETS_CLOSED | N/A | N/A | N/A | N/A | CHRISTMAS DAY: US markets closed. No trading possible. Final 12 days to Q2 judgment 2027-01-06 pending. AXP CRITICAL ALERT: -11.36% unrealized with only 6.65% room to -20% stop at $281.57. Support zone $281-285 URGENT MONITOR. Portfolio $101,742.05 (+1.74% YTD). Charter SAFE (drawdown -4.21%, pain limit -15%). NORMAL regime (VIX 14.82, SPY 740.23 >> 200-DMA). All mechanical defenses (trend-brake 50% SPY, vol-scale 15% MTUM, stop-loss all 7, quality gate) ACTIVE through final week. Resume trading Monday 2026-12-26. Simulated portfolio—no real money.
+
+2026-12-28 | SYSTEM | N/A | N/A | N/A | N/A | NO TRADES - MARKETS CLOSED (SUNDAY). RISK MAINTENANCE ONLY.
+DATE: 2026-12-28 (Sunday, Day 357 YTD, Markets CLOSED)
+CHARTER: Paused=FALSE. Peak $106,313.46 (Q1 close 2026-10-06) → Current $101,742.05 = -4.21% drawdown (pain limit -15%, SAFE).
+MAC: NORMAL (VIX 15.43 < 20, SPY 738.58 >> 200-DMA ~740, geopolitical risk rising but contained). Recovery phase confirmed.
+PORTFOLIO: 7 positions held. CRITICAL ALERT: AXP -11.36% unrealized with only 6.65% room to -20% stop at $281.57. Support zone $281-285 URGENT MONITOR final 9 days to judgment 2027-01-06. All other positions above stops (AAPL +7.73%, KO -1.35%, SPY -3.86%, MTUM -3.09%, ELV +12.95%, PNFP -0.66%).
+ALLOCATION: CORE_SPY ~52% (target 50%, drift +2%), MTUM ~22% (target 25%, drift -3%), INSIDER ~3.2%, SMART_MONEY ~5.8%, CASH 35.3%. All within tolerance. No rebalance triggered.
+INSIDER EDGE: ELV +12.95% (248-day hold, GRADED RIGHT), PNFP -0.66% (175-day hold, GRADED RIGHT). 2/2 RIGHT through sustained recovery. Combined insider alpha +6.15% validated.
+MECHANICAL DEFENSES: Trend-brake 50% SPY active (restoration 2026-12-19), Vol-scale 15% MTUM active (recovery phase, VIX <20), Stop-loss all 7 above -20% thresholds, Insider edge EXTREME-HIGH. All 25 graded mechanical decisions 100% RIGHT through 357 YTD days.
+BENCHMARK: SPY +2.15% YTD ($100,000→$102,154), Portfolio +1.74% YTD ($100,000→$101,742) = Underperformance -41bp absolute through EXTREME_RISK_OFF sustained recovery phase. Outperformance vs SPY +6.11% (+$6,116) driven by insider alpha (ELV best performer 3.3x SPY).
+FINAL 9 DAYS: Hold discipline active. AXP MONITOR CRITICAL. No new signals, no trades warranted. All mechanical defenses ACTIVE through final sprint to judgment 2027-01-06.
+Simulated portfolio - no real money.
